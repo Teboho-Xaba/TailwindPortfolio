@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teboho Xaba</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="script.js"></script>
+    <script
+      src="https://kit.fontawesome.com/2175a37b79.js"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      @keyframes animate-profile-picture {
+        0% {
+          transform: scale(0);
+        }
+        80% {
+          transform: scale(1.1);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+      @keyframes fade-up {
+        0% {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes fade-in {
+        0% {
+          opacity: 0;
+        }
+        100% {
+          opacity: 1;
+        }
+      }
+      @keyframes animate-wave {
+        0% {
+          transform: rotate(0);
+        }
+        50% {
+          transform: rotate(30deg);
+        }
+        100% {
+          transform: rotate(0);
+        }
+      }
+      @keyframes navLinkFade {
+        from {
+          opacity: 0;
+          transform: translateX(50px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0px);
+        }
+      }
+    </style>
+  </head>
+  <body class="font-lato m-0 box-border scroll-smooth">
+    <section id="about" class="min-h-screen flex flex-col">
+      <nav
+        class="h-[100px] max-w-4xl mx-auto flex justify-between items-center px-3"
+      >
+        <div class="personal_logo text-2xl text-blue-600 font-bold mx-3">
+          Teboho Xaba
+        </div>
+        <ul class="nav-links flex">
+          <li>
+            <a
+              href="#Languages"
+              class="nav__link--anchor mx-3 text-gray-900 font-bold relative after:content-[''] after:absolute after:h-[3px] after:w-0 after:bottom-[-3px] after:right-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full hover:after:left-0"
+              >Languages</a
+            >
+          </li>
+          <li>
+            <a
+              href="#Projects"
+              class="nav__link--anchor mx-3 text-gray-900 font-bold relative after:content-[''] after:absolute after:h-[3px] after:w-0 after:bottom-[-3px] after:right-0 after:bg-black after:transition-all after:duration-300 hover:after:w-full hover:after:left-0"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a
+              href="#Contacts"
+              class="nav__link--anchor bg-blue-700 text-white px-5 py-2 rounded-full transition-all duration-300 hover:bg-blue-800"
+              >Contacts</a
+            >
+          </li>
+        </ul>
+        <div class="burger hidden">
+          <div class="line1 w-6 h-[3px] bg-blue-600 my-[5px]"></div>
+          <div class="line2 w-6 h-[3px] bg-blue-600 my-[5px]"></div>
+          <div class="line3 w-6 h-[3px] bg-blue-600 my-[5px]"></div>
+        </div>
+      </nav>
+      <div class="flex flex-1">
+        <div class="about-me__info max-w-3xl mx-auto px-3">
+          <div
+            class="about-me__info--container flex flex-col items-center text-center"
+          >
+            <figure
+              class="about-me__pic--mask w-[100px] h-[100px] rounded-full overflow-hidden shadow-lg mb-7 animate-[animate-profile-picture_800ms_200ms_backwards]"
+            >
+              <img
+                src="assets/Me.jpg"
+                class="about-me__picture w-full scale-150 pt-2"
+                alt=""
+              />
+            </figure>
+            <h1
+              class="about-me__info--title text-4xl text-gray-900 mb-4 animate-[fade-up_650ms_400ms_backwards]"
+            >
+              Hello, I'm <span class="text-blue-600">Teboho Xaba</span>
+            </h1>
+            <p
+              class="about-me__para text-xl mb-7 animate-[fade-up_650ms_600ms_backwards]"
+            >
+              I'm an
+              <strong class="text-blue-600"
+                >aspiring frontend software engineer</strong
+              >
+              with a great passion for web design, web development, responsive
+              web applications and the digital technology sphere.
+            </p>
+            <div class="about-links animate-[fade-up_650ms_800ms_backwards]">
+              <a
+                href=""
+                class="about-me__link text-xl text-gray-900 px-4 hover:opacity-70"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a
+                href=""
+                class="about-me__link text-xl text-gray-900 px-4 hover:opacity-70"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                href=""
+                class="about-me__link text-xl text-gray-900 px-4 hover:opacity-70"
+                ><i class="far fa-envelope"></i
+              ></a>
+              <a
+                href=""
+                class="about-me__link text-xl text-gray-900 px-4 hover:opacity-70"
+                ><i class="fas fa-file"></i
+              ></a>
+            </div>
+          </div>
+          <figure class="about-me__img--container flex-1 flex items-center">
+            <img
+              src="assets/undraw.png"
+              class="about-me__img w-full animate-[fade-in_1200ms_800ms_backwards]"
+              alt=""
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section id="Languages" class="bg-gray-100 py-12">
+      <div class="container max-w-3xl mx-auto px-3">
+        <h1 class="section__title text-4xl text-gray-900 mb-5 text-center">
+          This is my current
+          <span class="text-blue-600">Tech Stack & Tools</span>
+        </h1>
+        <div class="language__list flex flex-wrap justify-center">
+          <div class="language w-1/4 flex justify-center relative">
+            <figure
+              class="language__img--wrapper flex justify-center items-center p-4"
+            >
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTML5_Badge.svg/240px-HTML5_Badge.svg.png"
+                alt="Html Logo"
+                class="language__img max-w-[100px] w-full transition-all duration-300 group-hover:brightness-75 group-hover:scale-90"
+              />
+            </figure>
+            <span
+              class="language__name absolute bottom-0 text-xl opacity-0 scale-0 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >HTML</span
+            >
+          </div>
+          <div class="language w-1/4 flex justify-center relative">
+            <figure
+              class="language__img--wrapper flex justify-center items-center p-4"
+            >
+              <img
+                src="https://cdn.iconscout.com/icon/free/png-256/css-131-722685.png"
+                alt="CSS Logo"
+                class="language__img max-w-[100px] w-full transition-all duration-300 group-hover:brightness-75 group-hover:scale-90"
+              />
+            </figure>
+            <span
+              class="language__name absolute bottom-0 text-xl opacity-0 scale-0 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >CSS</span
+            >
+          </div>
+          <div class="language w-1/4 flex justify-center relative">
+            <figure
+              class="language__img--wrapper flex justify-center items-center p-4"
+            >
+              <img
+                src="https://cdn.iconscout.com/icon/free/png-256/javascript-1-225993.png"
+                alt="JavaScript Logo"
+                class="language__img max-w-[100px] w-full transition-all duration-300 group-hover:brightness-75 group-hover:scale-90"
+              />
+            </figure>
+            <span
+              class="language__name absolute bottom-0 text-xl opacity-0 scale-0 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >JavaScript</span
+            >
+          </div>
+          <div class="language w-1/4 flex justify-center relative">
+            <figure
+              class="language__img--wrapper flex justify-center items-center p-4"
+            >
+              <img
+                src="./assets/Tailwind_CSS_Logo.svg"
+                alt="Tailwind CSS Logo"
+                class="language__img max-w-[100px] w-full transition-all duration-300 group-hover:brightness-75 group-hover:scale-90"
+              />
+            </figure>
+            <span
+              class="language__name absolute bottom-0 text-xl opacity-0 scale-0 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >Tailwind CSS</span
+            >
+          </div>
+          <div class="language w-1/4 flex justify-center relative">
+            <figure
+              class="language__img--wrapper flex justify-center items-center p-4"
+            >
+              <img
+                src="./assets/Bootstrap_logo.svg"
+                alt="Bootstrap Logo"
+                class="language__img max-w-[100px] w-full transition-all duration-300 group-hover:brightness-75 group-hover:scale-90"
+              />
+            </figure>
+            <span
+              class="language__name absolute bottom-0 text-xl opacity-0 scale-0 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >Bootstrap</span
+            >
+          </div>
+          <div class="language w-1/4 flex justify-center relative">
+            <figure
+              class="language__img--wrapper flex justify-center items-center p-4"
+            >
+              <img
+                src="./assets/NodeJS.png"
+                alt="NodeJS Logo"
+                class="language__img max-w-[100px] w-full transition-all duration-300 group-hover:brightness-75 group-hover:scale-90"
+              />
+            </figure>
+            <span
+              class="language__name absolute bottom-0 text-xl opacity-0 scale-0 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >Nodejs</span
+            >
+          </div>
+          <div class="language w-1/4 flex justify-center relative">
+            <figure
+              class="language__img--wrapper flex justify-center items-center p-4"
+            >
+              <img
+                src="./assets/Deno_Logo_2024.svg"
+                alt="Deno Logo"
+                class="language__img max-w-[100px] w-full transition-all duration-300 group-hover:brightness-75 group-hover:scale-90"
+              />
+            </figure>
+            <span
+              class="language__name absolute bottom-0 text-xl opacity-0 scale-0 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >Deno</span
+            >
+          </div>
+          <div class="language w-1/4 flex justify-center relative">
+            <figure
+              class="language__img--wrapper flex justify-center items-center p-4"
+            >
+              <img
+                src="./assets/Visual_Studio_Code_1.35_icon.svg"
+                alt="VS Code Logo"
+                class="language__img max-w-[100px] w-full transition-all duration-300 group-hover:brightness-75 group-hover:scale-90"
+              />
+            </figure>
+            <span
+              class="language__name absolute bottom-0 text-xl opacity-0 scale-0 transition-all duration-300 group-hover:opacity-100 group-hover:scale-100"
+              >VS Code</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="Projects" class="py-12">
+      <div class="container max-w-3xl mx-auto px-3">
+        <h1 class="section__title text-4xl text-gray-900 mb-5 text-center">
+          Here are some of my <span class="text-blue-600">projects</span>
+        </h1>
+        <ul class="project__list pt-10">
+          <li class="project mb-[135px] last:mb-10">
+            <div
+              class="project__wrapper flex shadow-2xl rounded-xl overflow-hidden relative group"
+            >
+              <img
+                src="assets/EmailTemplate.PNG"
+                class="project__img w-full transition-all duration-500 group-hover:scale-105 group-hover:blur-sm"
+                alt="Music Player project"
+              />
+              <div
+                class="project__description absolute top-1/2 left-[90px] max-w-[550px] transform translate-y-full opacity-0 transition-all duration-300 group-hover:-translate-y-1/2 group-hover:opacity-100 z-10"
+              >
+                <h3
+                  class="project__description--title text-4xl text-white text-left"
+                >
+                  Email Template
+                </h3>
+                <h4
+                  class="project__description--sub-title text-white text-left my-4"
+                >
+                  Html, CSS, Responsive Design
+                </h4>
+                <p class="project__description--para text-white text-left my-4">
+                  A standard email template design which serves as a
+                  foundational layout for emails.
+                </p>
+                <div class="project__description--links">
+                  <a
+                    href="https://github.com/Teboho-Xaba/ResponsiveEmailTemplate"
+                    target="_blank"
+                    class="project__description--link text-xl text-white mr-4"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                  <a
+                    href="https://teboho-xaba.github.io/ResponsiveEmailTemplate/"
+                    class="project__description--link text-xl text-white"
+                    ><i class="fa-solid fa-link"></i
+                  ></a>
+                </div>
+              </div>
+              <div
+                class="absolute inset-0 bg-gray-900 opacity-0 transition-all duration-450 group-hover:opacity-70 group-hover:translate-y-0 z-[2]"
+              ></div>
+            </div>
+          </li>
+          <li class="project mb-[135px] last:mb-10">
+            <div
+              class="project__wrapper flex shadow-2xl rounded-xl overflow-hidden relative group"
+            >
+              <img
+                src="assets/Bankist.PNG"
+                class="project__img w-full transition-all duration-500 group-hover:scale-105 group-hover:blur-sm"
+                alt="Bank UI"
+              />
+              <div
+                class="project__description absolute top-1/2 left-[90px] max-w-[550px] transform translate-y-full opacity-0 transition-all duration-300 group-hover:-translate-y-1/2 group-hover:opacity-100 z-10"
+              >
+                <h3
+                  class="project__description--title text-4xl text-white text-left"
+                >
+                  Functional Banking UI
+                </h3>
+                <h4
+                  class="project__description--sub-title text-white text-left my-4"
+                >
+                  Html, CSS, JavaScript
+                </h4>
+                <p class="project__description--para text-white text-left my-4">
+                  A simple and convenient calculator app that allows for all the
+                  basic calculator functionalities for your needs.
+                </p>
+                <div class="project__description--links">
+                  <a
+                    href="http://github.com/Teboho-Xaba/NumbersBankist"
+                    target="_blank"
+                    class="project__description--link text-xl text-white mr-4"
+                    ><i class="fa-brands fa-github"></i
+                  ></a>
+                  <a
+                    href="https://teboho-xaba.github.io/NumbersBankist/"
+                    class="project__description--link text-xl text-white"
+                    ><i class="fa-solid fa-link"></i
+                  ></a>
+                </div>
+              </div>
+              <div
+                class="absolute inset-0 bg-gray-900 opacity-0 transition-all duration-450 group-hover:opacity-70 group-hover:translate-y-0 z-[2]"
+              ></div>
+            </div>
+          </li>
+          <li class="project mb-[135px] last:mb-10">
+            <div
+              class="project__wrapper flex shadow-2xl rounded-xl overflow-hidden relative group"
+            >
+              <img
+                src="assets/CleanedUp.PNG"
+                class="project__img w-full transition-all duration-500 group-hover:scale-105 group-hover:blur-sm"
+                alt="Black jack project"
+              />
+              <div
+                class="project__description absolute top-1/2 left-[90px] max-w-[550px] transform translate-y-full opacity-0 transition-all duration-300 group-hover:-translate-y-1/2 group-hover:opacity-100 z-10"
+              >
+                <h3
+                  class="project__description--title text-4xl text-white text-left"
+                >
+                  Cleaning Services Landing Page
+                </h3>
+                <h4
+                  class="project__description--sub-title text-white text-left my-4"
+                >
+                  Tailwind, JavaScript
+                </h4>
+                <p class="project__description--para text-white text-left my-4">
+                  One of gamblers' worst nightmares - Blackjack. A game where
+                  the user has to obtain cards that add up to 21 to score a
+                  "Blackjack" and win the game.
+                </p>
+                <div class="project__description--links">
+                  <a
+                    href="https://github.com/Teboho-Xaba/CleanUp"
+                    target="_blank"
+                    class="project__description--link text-xl text-white mr-4"
+                    ><i class="fa-brands fa-github"></i
+                  ></a>
+                  <a
+                    href="https://teboho-xaba.github.io/CleanUp/"
+                    class="project__description--link text-xl text-white"
+                    ><i class="fa-solid fa-link"></i
+                  ></a>
+                </div>
+              </div>
+              <div
+                class="absolute inset-0 bg-gray-900 opacity-0 transition-all duration-450 group-hover:opacity-70 group-hover:translate-y-0 z-[2]"
+              ></div>
+            </div>
+          </li>
+          <li class="project mb-[135px] last:mb-10">
+            <div
+              class="project__wrapper flex shadow-2xl rounded-xl overflow-hidden relative group"
+            >
+              <img
+                src="assets/RareDesigns.PNG"
+                class="project__img w-full transition-all duration-500 group-hover:scale-105 group-hover:blur-sm"
+                alt="Black jack project"
+              />
+              <div
+                class="project__description absolute top-1/2 left-[90px] max-w-[550px] transform translate-y-full opacity-0 transition-all duration-300 group-hover:-translate-y-1/2 group-hover:opacity-100 z-10"
+              >
+                <h3
+                  class="project__description--title text-4xl text-white text-left"
+                >
+                  Ecommerce Store
+                </h3>
+                <h4
+                  class="project__description--sub-title text-white text-left my-4"
+                >
+                  Bootstrap, JavaScript
+                </h4>
+                <p class="project__description--para text-white text-left my-4">
+                  One of gamblers' worst nightmares - Blackjack. A game where
+                  the user has to obtain cards that add up to 21 to score a
+                  "Blackjack" and win the game.
+                </p>
+                <div class="project__description--links">
+                  <a
+                    href="https://github.com/Teboho-Xaba/RareDesigns1"
+                    target="_blank"
+                    class="project__description--link text-xl text-white mr-4"
+                    ><i class="fa-brands fa-github"></i
+                  ></a>
+                  <a
+                    href="https://teboho-xaba.github.io/RareDesigns1/"
+                    class="project__description--link text-xl text-white"
+                    ><i class="fa-solid fa-link"></i
+                  ></a>
+                </div>
+              </div>
+              <div
+                class="absolute inset-0 bg-gray-900 opacity-0 transition-all duration-450 group-hover:opacity-70 group-hover:translate-y-0 z-[2]"
+              ></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <footer id="Contacts" class="bg-gray-900 py-[8%]">
+      <div
+        class="footer__row flex flex-col items-center justify-center max-w-3xl mx-auto px-3"
+      >
+        <a href="#" class="footer__anchor relative mb-5 group">
+          <figure class="footer__logo">
+            <img
+              src="./assets/LogoSample_ByTailorBrands.jpg"
+              class="footer__logo--img w-[70px] h-[70px] bg-black"
+              alt=""
+            />
+          </figure>
+          <span
+            class="footer__logo--popper absolute right-0 top-[30px] text-white font-bold opacity-0 transition-all duration-300 group-hover:translate-x-[60px] group-hover:opacity-100"
+          >
+            Top <i class="fas fa-arrow-up"></i>
+          </span>
+        </a>
+        <div
+          class="footer__social--list flex justify-around max-w-[500px] w-full mb-7"
+        >
+          <a
+            href="assets/The Resume.pdf"
+            target="_blank"
+            class="footer__social--link text-white relative after:content-[''] after:absolute after:h-[3px] after:w-0 after:bottom-[-3px] after:right-0 after:bg-white after:transition-all after:duration-300 hover:after:w-full hover:after:left-0"
+            >Resume</a
+          >
+        </div>
+        <div class="footer__copyright text-white">
+          Copyright © 2025 Teboho Xaba
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
